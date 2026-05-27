@@ -1,0 +1,580 @@
+fileFormatVersion: 2
+guid: 2a0058858dccf0a4f8bbae671c7ab8f2
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: player-stay 1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 294
+        width: 34
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca4e081740afdf140a19f1604cbf48d4
+      internalID: 292379484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-stay 1_1
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 294
+        width: 34
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 995c3a81726943b4eb62bdaa3881c268
+      internalID: -744012041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-stay 1_2
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 294
+        width: 34
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62ca2db4b6c49134896154801c2ea70c
+      internalID: -1877783484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-stay 1_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 244
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28b1c3d3da563954c8b579181bcafa7e
+      internalID: 2133489962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-stay 1_4
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 244
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a767cfd414ed034ab490a76e871bd58
+      internalID: -520553412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-stay 1_5
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 244
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0eb8497847feb9a41b98c7249c316f25
+      internalID: -1222640008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-stay 1_6
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 244
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 280cb3f2c1f6faf4486a5c2f6495e857
+      internalID: 366758020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-stay 1_7
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 244
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c46f202247719dd44a4e9c6a3670d4c0
+      internalID: -523200673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-stay 1_8
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 244
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dae11796e38174d4da9e2a591f82e385
+      internalID: 499505439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-stay 1_9
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 244
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a363dbc5f63e48249bbb347f4a600e75
+      internalID: -729406620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-stay 1_10
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 244
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 046779e869b65584ead3ae24ddb79082
+      internalID: 1383638637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-stay 1_11
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 244
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d014ef51ce0e92846a6f122a924ace2f
+      internalID: -1139064750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-stay 1_12
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 244
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6211ec330a58ea40a11a3732ba056e3
+      internalID: 1131710043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-stay 1_13
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 244
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60c07fe4d447d2347a0a5d807df4cce6
+      internalID: 1257849559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-stay 1_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 194
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c4e3ad56ce3863429f4a1b6d085b7e5
+      internalID: -1046905729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-stay 1_15
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 194
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dde44a89ab0a88d46b649fbe2df799d5
+      internalID: 2125780879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-stay 1_16
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 194
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 320d18689f6b65c4699d41c8c1c7e386
+      internalID: 166523244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-stay 1_17
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 194
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fff6e68887ed4f45a365f1ca4d91b2b
+      internalID: 1456981044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-stay 1_18
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 194
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c684efd377f940458cb2131d59df014
+      internalID: 1493494608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-stay 1_19
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 194
+        width: 34
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9bcad5168cb82d40ada1dc56e25c3d8
+      internalID: -819291769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      player-stay 1_0: 292379484
+      player-stay 1_1: -744012041
+      player-stay 1_10: 1383638637
+      player-stay 1_11: -1139064750
+      player-stay 1_12: 1131710043
+      player-stay 1_13: 1257849559
+      player-stay 1_14: -1046905729
+      player-stay 1_15: 2125780879
+      player-stay 1_16: 166523244
+      player-stay 1_17: 1456981044
+      player-stay 1_18: 1493494608
+      player-stay 1_19: -819291769
+      player-stay 1_2: -1877783484
+      player-stay 1_20: -1903655691
+      player-stay 1_21: -1853134253
+      player-stay 1_22: -885192629
+      player-stay 1_23: -267428121
+      player-stay 1_24: 801061644
+      player-stay 1_25: -583988488
+      player-stay 1_26: 2121862309
+      player-stay 1_27: 1288851511
+      player-stay 1_28: 1365386340
+      player-stay 1_29: -1677920829
+      player-stay 1_3: 2133489962
+      player-stay 1_30: 1843967897
+      player-stay 1_31: -1406312140
+      player-stay 1_32: -1052741985
+      player-stay 1_33: 789133301
+      player-stay 1_34: -117400691
+      player-stay 1_35: 386975744
+      player-stay 1_36: -1130375946
+      player-stay 1_37: 1100400629
+      player-stay 1_38: -1989936209
+      player-stay 1_39: -164284496
+      player-stay 1_4: -520553412
+      player-stay 1_40: -767246006
+      player-stay 1_41: 767488724
+      player-stay 1_42: 2104153176
+      player-stay 1_43: -1089729544
+      player-stay 1_44: 589168495
+      player-stay 1_45: -1335738262
+      player-stay 1_5: -1222640008
+      player-stay 1_6: 366758020
+      player-stay 1_7: -523200673
+      player-stay 1_8: 499505439
+      player-stay 1_9: -729406620
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
